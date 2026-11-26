@@ -1,0 +1,14 @@
+{
+  "window_samples": 128,
+  "overlap": 0.5,
+  "random_state": 42,
+  "n_estimators": 300,
+  "sensor_columns": [
+    "acc_x",
+    "acc_y",
+    "acc_z",
+    "gyro_x",
+    "gyro_y",
+    "gyro_z"
+  ]
+}
